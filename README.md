@@ -1,10 +1,6 @@
 <h1 align="center">
-  <img alt="Logo" src="./.github/logo.webp" width="20%">
-</h1>
-
-<h3 align="center">
   Finanças JPA
-</h3>
+</h1>
 
 <p align="center">Laboratório prático para estudo de persistência com JPA e Hibernate</p>
 
